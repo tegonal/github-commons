@@ -59,8 +59,8 @@ Thus, if you have not already pulled tegonal-scripts, then [gt pull them](https:
 And then in your pull-hook.sh you can use it as follows:
 
 <gt-pull-hook-functions>
-
 <!-- auto-generated, do not modify here but in src/gt/pull-hook-functions.sh.doc -->
+
 ```bash
 #!/usr/bin/env bash
 set -euo pipefail

@@ -47,7 +47,7 @@ function cleanupOnPushToMain() {
 	cp "$dir_of_github_commons/gt/signing-key.public.asc" "$projectDir/.gt/signing-key.public.asc"
 	cp "$dir_of_github_commons/gt/signing-key.public.asc.actual_sig" "$projectDir/.gt/signing-key.public.asc.sig"
 
-	cp -r "$dir_of_github_commons"/.github/* "$projectDir/.github/" || die "could not copy files to .github"
+	cp -R "$dir_of_github_commons"/.github/* "$projectDir/.github/" || die "could not copy files to .github"
 	find "$projectDir/.github" -type f -name "*.sig" -exec rm -f {} \; || true
 	rm "$projectDir/.github/workflows/matrix_commons.mjs" || logWarning "could not delete matrix_common.js - do it manually"
 	rm "$projectDir/.github/workflows/vlsi_matrix_builder.mjs" || logWarning "could not delete vlsi_matrix_builder.mjs - do it manually"
