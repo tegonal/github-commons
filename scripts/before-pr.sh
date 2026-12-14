@@ -8,7 +8,7 @@
 #                                         Version: v6.1.0-SNAPSHOT
 ###################################
 set -euo pipefail
-shopt -s inherit_errexit
+shopt -s inherit_errexit || { echo >&2 "ERROR: inherit_errexit requires bash version >=4.4" && exit 1; }
 unset CDPATH
 
 if ! [[ -v scriptsDir ]]; then
