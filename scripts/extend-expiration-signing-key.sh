@@ -14,8 +14,8 @@ unset CDPATH
 if ! [[ -v scriptsDir ]]; then
 	scriptsDir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]:-$0}")" >/dev/null && pwd 2>/dev/null)"
 	readonly scriptsDir
+	source "$scriptsDir/dirs.source.sh"
 fi
-source "$scriptsDir/dirs.source.sh"
 
 function extendExpirationSigningKey() {
 	local tmpDir

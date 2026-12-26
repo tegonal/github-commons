@@ -15,9 +15,8 @@ TEGONAL_GITHUB_COMMONS_LATEST_VERSION="v6.0.1"
 if ! [[ -v scriptsDir ]]; then
 	scriptsDir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]:-$0}")" >/dev/null && pwd 2>/dev/null)"
 	readonly scriptsDir
+	source "$scriptsDir/dirs.source.sh"
 fi
-source "$scriptsDir/dirs.source.sh"
-
 sourceOnce "$dir_of_tegonal_scripts/utility/cleanups.sh"
 sourceOnce "$dir_of_github_commons/gt/pull-hook-functions.sh"
 sourceOnce "$dir_of_tegonal_scripts/utility/update-bash-docu.sh"
