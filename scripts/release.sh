@@ -32,12 +32,6 @@ function release() {
 	local -a releaseFilesTemplateArgs
 	addLocalVarMatchingParamNamesToArgs releaseFilesTemplateParams releaseFilesTemplateArgs
 
-	function findFilesToRelease() {
-		find "$projectDir/src" \
-			-not -name "*.doc.sh" \
-			"$@"
-	}
-
 	function release_afterVersionHook() {
 		source "$dir_of_tegonal_scripts/releasing/params/after-version-update-hook.params.source.sh" || traceAndDie "could not source after-version-update-hook.params.source.sh"
 		source "$dir_of_tegonal_scripts/releasing/params/after-version-update-hook.params-definition.source.sh" || traceAndDie "could not source after-version-update-hook.params-definition.source.sh"

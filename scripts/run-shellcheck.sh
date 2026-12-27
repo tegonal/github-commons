@@ -23,7 +23,7 @@ function customRunShellcheck() {
 
 	# shellcheck disable=SC2034		# is passed by name to runShellcheck
 	declare -a dirs=("$srcDir" "$scriptsDir")
-	declare sourcePath="$srcDir:$scriptsDir:$dir_of_tegonal_scripts"
+	declare sourcePath="$srcDir:$scriptsDir:$dir_of_tegonal_scripts:$dir_of_gt"
 	runShellcheck dirs "$sourcePath"
 }
 
